@@ -1,60 +1,80 @@
-# Krova
+# Krova Sweets
 
-**Krova** — a luxurious black-and-gold sweet brand. Handcrafted single-origin
-chocolates and couture confections, dressed in midnight and 24K gold.
+**Krova Sweets** — a **fictional** luxury confectionery brand concept.
+_"The Taste of Gold, Wrapped in Midnight."_
 
-This repository contains the official Krova marketing website: a fast,
-responsive, single-page experience built with plain HTML, CSS, and JavaScript
-(no build step, no dependencies).
+A premium, cinematic landing page built as a portfolio / UI-UX showcase: matte
+black, warm gold, elegant serif display type, soft ambient lighting, floating
+gold particles, and smooth premium animations.
 
-## Sections
+> **Disclaimer:** Krova Sweets is a fictional luxury brand concept created for
+> portfolio, UI/UX, and software development purposes only. It does not
+> represent a real company, and no products are actually sold.
 
-- **Hero** — brand statement with animated gold glow
-- **Collections** — Noir Royale, Gilded Truffles, Amber Pralines, Midnight Bonbons
-- **Craft** — the slow-made, hand-tempered process
-- **Stats** — animated counters
-- **Gifting** — keepsake gift tiers
-- **Story** — brand philosophy
-- **Testimonials** — customer praise
-- **Newsletter** — email signup (client-side validation)
+## Tech stack
 
-## Features
+- **Next.js 14** (App Router) — statically exported (`output: "export"`)
+- **React 18** + **TypeScript** (strict)
+- **Tailwind CSS** — custom black & gold design tokens
+- **Framer Motion** — entrance, scroll-reveal, hover & counter animations
+- **next/font** (Playfair Display + Jost) and **next/image** (lazy-loaded)
 
-- Pure static site — open `index.html` in any browser
-- Fully responsive (mobile menu, fluid type)
-- Scroll-reveal animations, animated stat counters, marquee
-- Accessible: keyboard-friendly nav, `prefers-reduced-motion` support
-- No tracking, no external scripts (fonts via Google Fonts only)
+## Highlights
 
-## Run locally
+- Mobile-first, fully responsive, accessible (skip link, focus rings, ARIA,
+  `prefers-reduced-motion` support throughout)
+- SEO: rich metadata, Open Graph/Twitter, JSON-LD, `robots.txt`
+- Component-based architecture with reusable UI primitives
+- Hero with floating gold particles + ambient lighting
+- Five collection cards with luxury hover animations and SVG artwork
+- Brand story, four-pillar experience grid, animated stat counters,
+  fictional testimonials, and a footer disclaimer
 
-Just open the file:
+## Project structure
+
+```
+app/
+  layout.tsx        # fonts, metadata/SEO, <html> shell, skip link
+  page.tsx          # composes all sections + JSON-LD
+  globals.css       # Tailwind layers, base theme, reduced-motion
+components/
+  Navbar, Hero, GoldParticles, Marquee, Collections, CollectionCard,
+  BrandStory, Experience, Stats, Testimonials, Footer
+  ui/               # Button, Reveal, SectionHeading, Wordmark
+lib/
+  data.ts           # all (fictional) content
+  motion.ts         # shared Framer Motion variants
+  clsx.ts           # className helper
+public/
+  collections/*.svg # luxury product artwork placeholders
+  robots.txt
+```
+
+## Develop
 
 ```sh
-open index.html        # macOS
-xdg-open index.html    # Linux
+npm install
+npm run dev      # http://localhost:3000
 ```
 
-Or serve it (recommended for clean relative paths):
+## Build (static export)
 
 ```sh
-python3 -m http.server 8000
-# then visit http://localhost:8000
+npm run build    # outputs static site to ./out
 ```
 
-## Structure
+## Deploy (Netlify)
 
-```
-index.html    — markup & content
-styles.css    — black & gold theme, layout, animations
-script.js     — nav, scroll reveal, counters, form
-```
+`netlify.toml` is preconfigured:
 
-## Brand palette
+- **Build command:** `npm run build`
+- **Publish directory:** `out`
 
-| Token        | Hex       | Use                |
-| ------------ | --------- | ------------------ |
-| Black        | `#0a0a0a` | Background         |
-| Gold         | `#d4af37` | Primary accent     |
-| Gold bright  | `#f3d27a` | Highlights         |
-| Cream        | `#f4ecd9` | Body text          |
+Pushing to the production branch triggers an automatic deploy.
+
+### A note on `npm audit`
+
+The remaining advisories concern the Next.js **server runtime** (image
+optimizer, RSC server responses, middleware, WebSocket upgrades). This site is
+a **static export** served as plain HTML/JS with no Next.js server, so those
+paths are not present in the deployed artifact.

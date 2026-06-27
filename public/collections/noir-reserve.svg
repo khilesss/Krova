@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" width="800" height="600">
+  <defs>
+    <linearGradient id="bg-nr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16140e"/>
+      <stop offset="1" stop-color="#0a0908"/>
+    </linearGradient>
+    <radialGradient id="glow-nr" cx="50%" cy="42%" r="55%">
+      <stop offset="0" stop-color="#caa23a" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#caa23a" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#caa23a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold-nr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6dd97"/>
+      <stop offset="45%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#a9842a"/>
+    </linearGradient>
+    <radialGradient id="sphere-nr" cx="38%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#f8e6ad"/>
+      <stop offset="45%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#8a6a1f"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-nr)"/>
+  <rect width="800" height="600" fill="url(#glow-nr)"/>
+  <rect x="20" y="20" width="760" height="560" rx="6" fill="none" stroke="#d4af37" stroke-opacity="0.22"/>
+  <g transform="translate(400 300) rotate(-12)">
+       <rect x="-120" y="-70" width="240" height="140" rx="10" fill="url(#gold-nr)" stroke="#f6dd97" stroke-opacity="0.5"/>
+       <rect x="-120" y="-70" width="240" height="46" rx="10" fill="#fff" fill-opacity="0.12"/>
+       <rect x="-120" y="34" width="240" height="36" rx="10" fill="#000" fill-opacity="0.22"/>
+       <text x="0" y="14" text-anchor="middle" font-family="Georgia, serif" font-size="46" fill="#6b521a">80%</text>
+     </g><circle cx="224.7" cy="172.5" r="0.9" fill="#f3d27a" fill-opacity="0.25"/><circle cx="453.6" cy="241.4" r="2.0" fill="#f3d27a" fill-opacity="0.44"/><circle cx="570.5" cy="297.6" r="1.4" fill="#f3d27a" fill-opacity="0.48"/><circle cx="718.2" cy="368.3" r="1.1" fill="#f3d27a" fill-opacity="0.41"/><circle cx="636.4" cy="170.9" r="1.2" fill="#f3d27a" fill-opacity="0.32"/><circle cx="719.7" cy="91.3" r="1.2" fill="#f3d27a" fill-opacity="0.61"/><circle cx="128.7" cy="254.3" r="1.1" fill="#f3d27a" fill-opacity="0.61"/><circle cx="114.1" cy="328.6" r="1.9" fill="#f3d27a" fill-opacity="0.52"/><circle cx="314.9" cy="64.3" r="1.6" fill="#f3d27a" fill-opacity="0.67"/><circle cx="269.5" cy="124.1" r="2.1" fill="#f3d27a" fill-opacity="0.68"/><circle cx="699.9" cy="127.8" r="1.4" fill="#f3d27a" fill-opacity="0.36"/><circle cx="489.4" cy="69.9" r="2.0" fill="#f3d27a" fill-opacity="0.49"/><circle cx="234.1" cy="271.0" r="1.4" fill="#f3d27a" fill-opacity="0.46"/><circle cx="127.1" cy="301.8" r="1.0" fill="#f3d27a" fill-opacity="0.68"/><circle cx="336.4" cy="401.4" r="1.6" fill="#f3d27a" fill-opacity="0.40"/><circle cx="475.7" cy="108.1" r="2.5" fill="#f3d27a" fill-opacity="0.27"/><circle cx="209.2" cy="263.9" r="2.2" fill="#f3d27a" fill-opacity="0.32"/><circle cx="309.4" cy="472.2" r="1.8" fill="#f3d27a" fill-opacity="0.24"/><circle cx="87.7" cy="369.0" r="2.6" fill="#f3d27a" fill-opacity="0.45"/><circle cx="719.5" cy="307.5" r="2.1" fill="#f3d27a" fill-opacity="0.61"/><circle cx="181.6" cy="135.6" r="1.9" fill="#f3d27a" fill-opacity="0.33"/><circle cx="203.3" cy="467.0" r="1.1" fill="#f3d27a" fill-opacity="0.34"/><circle cx="71.2" cy="286.0" r="2.2" fill="#f3d27a" fill-opacity="0.38"/><circle cx="406.4" cy="124.9" r="1.3" fill="#f3d27a" fill-opacity="0.52"/><circle cx="596.1" cy="255.3" r="1.3" fill="#f3d27a" fill-opacity="0.26"/><circle cx="77.7" cy="492.5" r="1.7" fill="#f3d27a" fill-opacity="0.46"/>
+  <text x="400" y="554" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="10" fill="#d4af37" fill-opacity="0.85">KROVA</text>
+</svg>
