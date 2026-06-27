@@ -1,0 +1,26 @@
+# Netlify configuration for the Krova static site.
+# Plain HTML/CSS/JS — no build step required.
+
+[build]
+  publish = "."
+  command = ""
+
+# Send sensible security headers for all routes.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), microphone=(), camera=()"
+
+# Cache static assets aggressively; they are versioned by content edits.
+[[headers]]
+  for = "/styles.css"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/script.js"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
