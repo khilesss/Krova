@@ -1,8 +1,8 @@
 {
-  "name": "krova-sweets",
+  "name": "krova-forge",
   "version": "1.0.0",
   "private": true,
-  "description": "Krova Sweets — a fictional luxury confectionery brand concept (portfolio / UI-UX showcase).",
+  "description": "Krova Forge — luxury web design, AI automation, branding and digital growth agency.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

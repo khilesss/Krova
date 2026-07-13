@@ -1,45 +1,31 @@
 import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
-import { Marquee } from "@/components/Marquee";
-import { Collections } from "@/components/Collections";
-import { BrandStory } from "@/components/BrandStory";
-import { Experience } from "@/components/Experience";
-import { Stats } from "@/components/Stats";
-import { Testimonials } from "@/components/Testimonials";
+import { Industries } from "@/components/Industries";
+import { Services } from "@/components/Services";
+import { Capabilities } from "@/components/Capabilities";
+import { Portfolio } from "@/components/Portfolio";
+import { Process } from "@/components/Process";
+import { WhyKrova } from "@/components/WhyKrova";
+import { Proof } from "@/components/Proof";
+import { Faq } from "@/components/Faq";
+import { Contact } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
-
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  name: "Krova Sweets",
-  description:
-    "A fictional luxury confectionery brand concept created for portfolio and UI/UX showcase purposes.",
-  inLanguage: "en",
-  about: {
-    "@type": "Brand",
-    name: "Krova Sweets",
-    slogan: "The Taste of Gold, Wrapped in Midnight.",
-    disambiguatingDescription:
-      "Fictional brand. Not a real company; no products are sold.",
-  },
-};
 
 export default function HomePage() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
       <Navbar />
-      <main>
+      <main id="main">
         <Hero />
-        <Marquee />
-        <Collections />
-        <BrandStory />
-        <Experience />
-        <Stats />
-        <Testimonials />
+        <Industries />
+        <Services />
+        <Capabilities />
+        <Portfolio />
+        <Process />
+        <WhyKrova />
+        <Proof />
+        <Faq />
+        <Contact />
       </main>
       <Footer />
     </>

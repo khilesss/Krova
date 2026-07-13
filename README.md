@@ -1,52 +1,58 @@
-# Krova Sweets
+# Krova Forge
 
-**Krova Sweets** — a **fictional** luxury confectionery brand concept.
-_"The Taste of Gold, Wrapped in Midnight."_
+**Krova Forge** — a luxury web design, AI automation, branding, and digital
+growth agency.
 
-A premium, cinematic landing page built as a portfolio / UI-UX showcase: matte
-black, warm gold, elegant serif display type, soft ambient lighting, floating
-gold particles, and smooth premium animations.
+A premium single-page website: matte black, luxury gold, strong serif display
+type, generous spacing, and restrained, weighty animation.
 
-> **Disclaimer:** Krova Sweets is a fictional luxury brand concept created for
-> portfolio, UI/UX, and software development purposes only. It does not
-> represent a real company, and no products are actually sold.
+## Authenticity policy
+
+This site contains **no fabricated credibility**:
+
+- No invented clients, client logos, awards, statistics, or media mentions.
+- No fake testimonials — the testimonial and case-study sections are honest,
+  clearly labelled placeholders until real proof exists.
+- Portfolio items are self-initiated **concept studies**, labelled as such.
+- Anything marked `[PLACEHOLDER — …]` in the code must only ever be replaced
+  with real information.
 
 ## Tech stack
 
 - **Next.js 14** (App Router) — statically exported (`output: "export"`)
 - **React 18** + **TypeScript** (strict)
 - **Tailwind CSS** — custom black & gold design tokens
-- **Framer Motion** — entrance, scroll-reveal, hover & counter animations
-- **next/font** (Playfair Display + Jost) and **next/image** (lazy-loaded)
+- **Framer Motion** — entrance, scroll-reveal, and micro-interactions
+- **next/font** (Playfair Display + Inter)
 
 ## Highlights
 
 - Mobile-first, fully responsive, accessible (skip link, focus rings, ARIA,
   `prefers-reduced-motion` support throughout)
-- SEO: rich metadata, Open Graph/Twitter, JSON-LD, `robots.txt`
-- Component-based architecture with reusable UI primitives
-- Hero with floating gold particles + ambient lighting
-- Five collection cards with luxury hover animations and SVG artwork
-- Brand story, four-pillar experience grid, animated stat counters,
-  fictional testimonials, and a footer disclaimer
+- SEO: rich metadata, Open Graph/Twitter, JSON-LD `ProfessionalService`
+  schema, `robots.txt`
+- Hand-built CSS/SVG interface mockups (browser, phone, dashboard, n8n-style
+  workflow) — no stock or AI-generated imagery
+- Working contact form via **Netlify Forms** (static-export friendly;
+  enable form detection in the Netlify dashboard after the first deploy)
 
 ## Project structure
 
 ```
 app/
-  layout.tsx        # fonts, metadata/SEO, <html> shell, skip link
-  page.tsx          # composes all sections + JSON-LD
+  layout.tsx        # fonts, metadata/SEO, JSON-LD schema, skip link
+  page.tsx          # composes all sections
   globals.css       # Tailwind layers, base theme, reduced-motion
 components/
-  Navbar, Hero, GoldParticles, Marquee, Collections, CollectionCard,
-  BrandStory, Experience, Stats, Testimonials, Footer
-  ui/               # Button, Reveal, SectionHeading, Wordmark
+  Navbar, Hero, Industries, Services, Capabilities, Portfolio,
+  Process, WhyKrova, Proof (case studies + testimonials placeholders),
+  Faq, Contact, Footer
+  ui/               # Button, Reveal, SectionHeading, Wordmark, Mockups
 lib/
-  data.ts           # all (fictional) content
+  data.ts           # all site content (single source of truth for copy)
   motion.ts         # shared Framer Motion variants
   clsx.ts           # className helper
 public/
-  collections/*.svg # luxury product artwork placeholders
   robots.txt
 ```
 
@@ -70,11 +76,12 @@ npm run build    # outputs static site to ./out
 - **Build command:** `npm run build`
 - **Publish directory:** `out`
 
-Pushing to the production branch triggers an automatic deploy.
+After the first deploy, enable **Forms → form detection** in the Netlify
+dashboard so the `project-enquiry` contact form starts receiving submissions.
 
-### A note on `npm audit`
+## Before launch checklist
 
-The remaining advisories concern the Next.js **server runtime** (image
-optimizer, RSC server responses, middleware, WebSocket upgrades). This site is
-a **static export** served as plain HTML/JS with no Next.js server, so those
-paths are not present in the deployed artifact.
+- Replace `SITE_URL` in `app/layout.tsx` with the real production domain.
+- Add real contact details in `components/Footer.tsx` (marked placeholder).
+- Replace concept studies with real client work as it ships.
+- Replace testimonial/case-study placeholders only with real client content.

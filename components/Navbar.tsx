@@ -40,7 +40,7 @@ export function Navbar() {
         className="container-luxe flex items-center justify-between py-4"
         aria-label="Primary"
       >
-        <Link href="#home" aria-label="Krova Sweets — home">
+        <Link href="#home" aria-label="Krova Forge — home">
           <Wordmark />
         </Link>
 
@@ -59,10 +59,10 @@ export function Navbar() {
         </ul>
 
         <Link
-          href="#collections"
+          href="#contact"
           className="hidden rounded-sm bg-gold-grad px-5 py-2.5 text-[0.72rem] font-medium uppercase tracking-wide2 text-noir shadow-gold-sm transition-transform duration-500 ease-luxe hover:-translate-y-0.5 md:inline-flex"
         >
-          Shop the Concept
+          Start a Project
         </Link>
 
         <button
@@ -103,7 +103,7 @@ export function Navbar() {
             className="overflow-hidden border-t border-gold/10 bg-noir/95 backdrop-blur-xl md:hidden"
           >
             <ul className="container-luxe flex flex-col py-2">
-              {[...navLinks, { href: "#collections", label: "Shop the Concept" }].map(
+              {[...navLinks, { href: "#contact", label: "Start a Project" }].map(
                 (link) => (
                   <li key={link.href}>
                     <Link

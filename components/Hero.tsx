@@ -1,9 +1,8 @@
 "use client";
 
 import { motion, useReducedMotion } from "framer-motion";
-import { GoldParticles } from "./GoldParticles";
 import { Button } from "./ui/Button";
-import { fadeUp, stagger } from "@/lib/motion";
+import { fadeUp, stagger, luxeEase } from "@/lib/motion";
 
 export function Hero() {
   const reduce = useReducedMotion();
@@ -11,56 +10,66 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative flex min-h-[100svh] flex-col items-center justify-center overflow-hidden bg-noir-fade px-6 pb-20 pt-32 text-center"
+      aria-label="Introduction"
+      className="relative flex min-h-[100svh] items-center overflow-hidden bg-noir"
     >
-      {/* Ambient lighting */}
+      {/* Ambient gold glow + hairline grid */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute left-1/2 top-[16%] h-[70vw] max-h-[760px] w-[70vw] max-w-[760px] -translate-x-1/2 rounded-full bg-[radial-gradient(circle,rgba(212,175,55,0.16),transparent_62%)] blur-2xl animate-shimmer"
+        className="pointer-events-none absolute inset-0 bg-noir-fade"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-noir to-transparent"
+        className="pointer-events-none absolute inset-0 opacity-[0.35]"
+        style={{
+          backgroundImage:
+            "linear-gradient(rgba(212,175,55,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(212,175,55,0.05) 1px, transparent 1px)",
+          backgroundSize: "72px 72px",
+          maskImage:
+            "radial-gradient(ellipse 90% 70% at 50% 30%, black, transparent)",
+          WebkitMaskImage:
+            "radial-gradient(ellipse 90% 70% at 50% 30%, black, transparent)",
+        }}
       />
-
-      <GoldParticles />
 
       <motion.div
-        className="relative z-10 max-w-4xl"
-        variants={stagger}
+        className="container-luxe relative z-10 py-36 text-center"
+        variants={reduce ? undefined : stagger}
         initial={reduce ? undefined : "hidden"}
         animate={reduce ? undefined : "show"}
       >
-        <motion.p variants={fadeUp} className="eyebrow mb-6">
-          Maison de Chocolat · A Design Concept
+        <motion.p
+          variants={reduce ? undefined : fadeUp}
+          className="eyebrow mb-6"
+        >
+          Web Design · AI Automation · Branding · Growth
         </motion.p>
 
         <motion.h1
-          variants={fadeUp}
-          className="font-serif text-[clamp(2.6rem,7vw,5.6rem)] font-semibold leading-[1.08] tracking-tight"
+          variants={reduce ? undefined : fadeUp}
+          className="mx-auto max-w-4xl font-serif text-5xl font-semibold leading-[1.08] text-cream sm:text-6xl lg:text-7xl"
         >
-          The Taste of <span className="gold-text">Gold</span>,
-          <br className="hidden sm:block" /> Wrapped in{" "}
-          <span className="gold-text">Midnight</span>.
+          Digital craft for brands
+          <br className="hidden sm:block" /> that{" "}
+          <span className="gold-text">refuse to blend&nbsp;in</span>
         </motion.h1>
 
         <motion.p
-          variants={fadeUp}
-          className="mx-auto mt-7 max-w-xl font-serif text-lg font-normal leading-relaxed text-ash sm:text-xl"
+          variants={reduce ? undefined : fadeUp}
+          className="mx-auto mt-7 max-w-2xl text-base leading-relaxed text-ash sm:text-lg"
         >
-          A fictional luxury confectionery concept where craftsmanship, design,
-          and indulgence become one.
+          Krova Forge is a luxury web design and AI automation agency. We build
+          websites, brands, and growth systems for businesses that compete on
+          quality — and want it to show.
         </motion.p>
 
         <motion.div
-          variants={fadeUp}
-          className="mt-10 flex flex-wrap items-center justify-center gap-4"
+          variants={reduce ? undefined : fadeUp}
+          className="mt-11 flex flex-col items-center justify-center gap-4 sm:flex-row"
         >
-          <Button href="#collections" variant="gold">
-            Explore Collection
-          </Button>
-          <Button href="#story" variant="ghost">
-            Discover the Story
+          <Button href="#contact">Start a Project</Button>
+          <Button href="#work" variant="ghost">
+            Explore Our Work
           </Button>
         </motion.div>
       </motion.div>
@@ -69,13 +78,22 @@ export function Hero() {
       {!reduce && (
         <motion.div
           aria-hidden="true"
-          className="absolute bottom-8 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2 text-[0.62rem] uppercase tracking-wide2 text-ash"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          transition={{ delay: 1.4, duration: 1 }}
+          transition={{ delay: 1.6, duration: 1, ease: luxeEase }}
+          className="absolute bottom-8 left-1/2 -translate-x-1/2"
         >
-          <span>Scroll</span>
-          <span className="h-11 w-px bg-gradient-to-b from-gold to-transparent" />
+          <div className="h-12 w-px overflow-hidden bg-gold/15">
+            <motion.div
+              className="h-4 w-px bg-gold"
+              animate={{ y: [0, 48] }}
+              transition={{
+                duration: 1.8,
+                repeat: Infinity,
+                ease: "easeInOut",
+              }}
+            />
+          </div>
         </motion.div>
       )}
     </section>
