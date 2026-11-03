@@ -1,0 +1,40 @@
+{
+  "make": "Porsche",
+  "model": "911 GT3",
+  "variant": "(992)",
+  "year": 2023,
+  "status": "available",
+  "demo": true,
+  "featured": false,
+  "categories": [
+    "performance"
+  ],
+  "price": 245000,
+  "currency": "EUR",
+  "priceOnApplication": false,
+  "mileageKm": 1850,
+  "condition": "Pre-owned",
+  "bodyType": "Coupé",
+  "exteriorColour": "Grey",
+  "exteriorColourName": "GT Silver Metallic",
+  "interiorColour": "Black",
+  "interiorColourName": "Black leather / Race-Tex",
+  "fuelType": "Petrol",
+  "transmission": "Dual-clutch",
+  "drivetrain": "RWD",
+  "engine": "4.0 L naturally aspirated flat-six",
+  "powerHp": 503,
+  "zeroToHundred": 3.4,
+  "topSpeedKmh": 318,
+  "city": "Munich",
+  "country": "DE",
+  "images": [],
+  "summary": "A 9,000 rpm naturally aspirated flat-six and double-wishbone front suspension.",
+  "description": "Demonstration listing. This vehicle is shown only to illustrate how KROVA AUTOMOTIVE presents a listing — it is not for sale and is not KROVA inventory. Mileage, colours, location and price are illustrative.",
+  "highlights": [
+    "Naturally aspirated 4.0 L flat-six",
+    "Double-wishbone front axle",
+    "Seven-speed PDK"
+  ],
+  "addedAt": "2026-10-18"
+}

@@ -85,3 +85,9 @@ dashboard so the `project-enquiry` contact form starts receiving submissions.
 - Add real contact details in `components/Footer.tsx` (marked placeholder).
 - Replace concept studies with real client work as it ships.
 - Replace testimonial/case-study placeholders only with real client content.
+
+## KROVA AUTOMOTIVE
+
+The [`automotive/`](automotive/) folder holds the separate KROVA AUTOMOTIVE website and vehicle marketplace, a
+standalone Next.js app with its own `package.json` and `netlify.toml`. Deploy it as its own Netlify site with the
+base directory set to `automotive`. See [`automotive/README.md`](automotive/README.md).

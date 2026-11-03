@@ -1,0 +1,41 @@
+{
+  "make": "Ferrari",
+  "model": "Purosangue",
+  "variant": "",
+  "year": 2023,
+  "status": "available",
+  "demo": true,
+  "featured": false,
+  "categories": [
+    "suv",
+    "luxury"
+  ],
+  "price": 695000,
+  "currency": "USD",
+  "priceOnApplication": false,
+  "mileageKm": 1500,
+  "condition": "Pre-owned",
+  "bodyType": "SUV",
+  "exteriorColour": "Grey",
+  "exteriorColourName": "Grigio Titanio",
+  "interiorColour": "Brown",
+  "interiorColourName": "Cuoio leather",
+  "fuelType": "Petrol",
+  "transmission": "Dual-clutch",
+  "drivetrain": "AWD",
+  "engine": "6.5 L naturally aspirated V12",
+  "powerHp": 715,
+  "zeroToHundred": 3.3,
+  "topSpeedKmh": 310,
+  "city": "Miami",
+  "country": "US",
+  "images": [],
+  "summary": "Ferrari's first four-door, four-seat car, powered by a naturally aspirated V12.",
+  "description": "Demonstration listing. This vehicle is shown only to illustrate how KROVA AUTOMOTIVE presents a listing — it is not for sale and is not KROVA inventory. Mileage, colours, location and price are illustrative.",
+  "highlights": [
+    "Naturally aspirated 6.5 L V12",
+    "Rear-hinged rear doors",
+    "Active suspension"
+  ],
+  "addedAt": "2026-08-28"
+}

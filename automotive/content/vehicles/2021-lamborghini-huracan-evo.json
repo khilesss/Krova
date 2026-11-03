@@ -1,0 +1,40 @@
+{
+  "make": "Lamborghini",
+  "model": "Huracán",
+  "variant": "EVO",
+  "year": 2021,
+  "status": "available",
+  "demo": true,
+  "featured": true,
+  "categories": [
+    "supercars"
+  ],
+  "price": 5200000,
+  "currency": "ZAR",
+  "priceOnApplication": false,
+  "mileageKm": 8900,
+  "condition": "Pre-owned",
+  "bodyType": "Coupé",
+  "exteriorColour": "Green",
+  "exteriorColourName": "Verde Mantis",
+  "interiorColour": "Black",
+  "interiorColourName": "Nero Ade",
+  "fuelType": "Petrol",
+  "transmission": "Dual-clutch",
+  "drivetrain": "AWD",
+  "engine": "5.2 L naturally aspirated V10",
+  "powerHp": 631,
+  "zeroToHundred": 2.9,
+  "topSpeedKmh": 325,
+  "city": "Johannesburg",
+  "country": "ZA",
+  "images": [],
+  "summary": "A naturally aspirated V10 with Lamborghini's integrated vehicle dynamics control.",
+  "description": "Demonstration listing. This vehicle is shown only to illustrate how KROVA AUTOMOTIVE presents a listing — it is not for sale and is not KROVA inventory. Mileage, colours, location and price are illustrative.",
+  "highlights": [
+    "Naturally aspirated 5.2 L V10",
+    "Rear-wheel steering",
+    "Lamborghini Dinamica Veicolo Integrata (LDVI)"
+  ],
+  "addedAt": "2026-10-24"
+}

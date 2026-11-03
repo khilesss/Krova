@@ -1,0 +1,40 @@
+{
+  "make": "McLaren",
+  "model": "720S",
+  "variant": "",
+  "year": 2020,
+  "status": "reserved",
+  "demo": true,
+  "featured": false,
+  "categories": [
+    "supercars"
+  ],
+  "price": 185000,
+  "currency": "GBP",
+  "priceOnApplication": false,
+  "mileageKm": 12400,
+  "condition": "Pre-owned",
+  "bodyType": "Coupé",
+  "exteriorColour": "Orange",
+  "exteriorColourName": "Papaya Spark",
+  "interiorColour": "Black",
+  "interiorColourName": "Carbon Black Alcantara",
+  "fuelType": "Petrol",
+  "transmission": "Dual-clutch",
+  "drivetrain": "RWD",
+  "engine": "4.0 L twin-turbo V8",
+  "powerHp": 710,
+  "zeroToHundred": 2.9,
+  "topSpeedKmh": 341,
+  "city": "London",
+  "country": "GB",
+  "images": [],
+  "summary": "Carbon-fibre Monocage II structure, dihedral doors and a 4.0 L twin-turbo V8.",
+  "description": "Demonstration listing. This vehicle is shown only to illustrate how KROVA AUTOMOTIVE presents a listing — it is not for sale and is not KROVA inventory. Mileage, colours, location and price are illustrative.",
+  "highlights": [
+    "Carbon-fibre Monocage II chassis",
+    "Proactive Chassis Control II",
+    "Seven-speed seamless-shift gearbox"
+  ],
+  "addedAt": "2026-10-20"
+}

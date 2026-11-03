@@ -1,0 +1,40 @@
+{
+  "make": "Porsche",
+  "model": "Taycan",
+  "variant": "Turbo S",
+  "year": 2023,
+  "status": "available",
+  "demo": true,
+  "featured": false,
+  "categories": [
+    "performance"
+  ],
+  "price": 165000,
+  "currency": "EUR",
+  "priceOnApplication": false,
+  "mileageKm": 7200,
+  "condition": "Pre-owned",
+  "bodyType": "Sedan",
+  "exteriorColour": "Black",
+  "exteriorColourName": "Jet Black Metallic",
+  "interiorColour": "Black",
+  "interiorColourName": "Black / Bordeaux leather",
+  "fuelType": "Electric",
+  "transmission": "Automatic",
+  "drivetrain": "AWD",
+  "engine": "Dual electric motors",
+  "powerHp": 750,
+  "zeroToHundred": 2.8,
+  "topSpeedKmh": 260,
+  "city": "Zurich",
+  "country": "CH",
+  "images": [],
+  "summary": "Porsche's electric sports saloon, with an 800-volt architecture.",
+  "description": "Demonstration listing. This vehicle is shown only to illustrate how KROVA AUTOMOTIVE presents a listing — it is not for sale and is not KROVA inventory. Mileage, colours, location and price are illustrative.",
+  "highlights": [
+    "800-volt electrical architecture",
+    "Two-speed rear transmission",
+    "Launch Control with overboost"
+  ],
+  "addedAt": "2026-09-02"
+}

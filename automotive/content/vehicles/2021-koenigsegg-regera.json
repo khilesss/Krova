@@ -1,0 +1,41 @@
+{
+  "make": "Koenigsegg",
+  "model": "Regera",
+  "variant": "",
+  "year": 2021,
+  "status": "available",
+  "demo": true,
+  "featured": false,
+  "categories": [
+    "hypercars",
+    "limited"
+  ],
+  "price": null,
+  "currency": "USD",
+  "priceOnApplication": true,
+  "mileageKm": 900,
+  "condition": "Pre-owned",
+  "bodyType": "Coupé",
+  "exteriorColour": "White",
+  "exteriorColourName": "Crystal White",
+  "interiorColour": "Black",
+  "interiorColourName": "Black leather",
+  "fuelType": "Hybrid",
+  "transmission": "Direct drive",
+  "drivetrain": "RWD",
+  "engine": "5.0 L twin-turbo V8 + three electric motors",
+  "powerHp": 1500,
+  "zeroToHundred": 2.8,
+  "topSpeedKmh": 410,
+  "city": "Miami",
+  "country": "US",
+  "images": [],
+  "summary": "Koenigsegg's hybrid grand tourer with the single-gear Koenigsegg Direct Drive system.",
+  "description": "Demonstration listing. This vehicle is shown only to illustrate how KROVA AUTOMOTIVE presents a listing — it is not for sale and is not KROVA inventory. Mileage, colours, location and price are illustrative.",
+  "highlights": [
+    "Koenigsegg Direct Drive — no conventional gearbox",
+    "Production limited to 80 units",
+    "Removable carbon-fibre roof"
+  ],
+  "addedAt": "2026-10-01"
+}

@@ -1,0 +1,40 @@
+{
+  "make": "Mercedes-AMG",
+  "model": "G 63",
+  "variant": "",
+  "year": 2023,
+  "status": "available",
+  "demo": true,
+  "featured": false,
+  "categories": [
+    "suv"
+  ],
+  "price": 4100000,
+  "currency": "ZAR",
+  "priceOnApplication": false,
+  "mileageKm": 4300,
+  "condition": "Pre-owned",
+  "bodyType": "SUV",
+  "exteriorColour": "Black",
+  "exteriorColourName": "Obsidian Black",
+  "interiorColour": "Black",
+  "interiorColourName": "Nappa leather",
+  "fuelType": "Petrol",
+  "transmission": "Automatic",
+  "drivetrain": "AWD",
+  "engine": "4.0 L twin-turbo V8",
+  "powerHp": 577,
+  "zeroToHundred": 4.5,
+  "topSpeedKmh": 220,
+  "city": "Cape Town",
+  "country": "ZA",
+  "images": [],
+  "summary": "AMG's hand-built 4.0 L V8 in the G-Class body, with three locking differentials.",
+  "description": "Demonstration listing. This vehicle is shown only to illustrate how KROVA AUTOMOTIVE presents a listing — it is not for sale and is not KROVA inventory. Mileage, colours, location and price are illustrative.",
+  "highlights": [
+    "Hand-built AMG 4.0 L V8 biturbo",
+    "Three locking differentials",
+    "AMG Speedshift nine-speed transmission"
+  ],
+  "addedAt": "2026-10-08"
+}

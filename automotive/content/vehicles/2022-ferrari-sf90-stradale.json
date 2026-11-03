@@ -1,0 +1,40 @@
+{
+  "make": "Ferrari",
+  "model": "SF90 Stradale",
+  "variant": "",
+  "year": 2022,
+  "status": "available",
+  "demo": true,
+  "featured": true,
+  "categories": [
+    "hypercars"
+  ],
+  "price": 450000,
+  "currency": "EUR",
+  "priceOnApplication": false,
+  "mileageKm": 3200,
+  "condition": "Pre-owned",
+  "bodyType": "Coupé",
+  "exteriorColour": "Red",
+  "exteriorColourName": "Rosso Corsa",
+  "interiorColour": "Black",
+  "interiorColourName": "Nero leather",
+  "fuelType": "Hybrid",
+  "transmission": "Dual-clutch",
+  "drivetrain": "AWD",
+  "engine": "4.0 L twin-turbo V8 + three electric motors",
+  "powerHp": 986,
+  "zeroToHundred": 2.5,
+  "topSpeedKmh": 340,
+  "city": "Monaco",
+  "country": "MC",
+  "images": [],
+  "summary": "Ferrari's plug-in hybrid flagship: a twin-turbo V8 and three electric motors working as one.",
+  "description": "Demonstration listing. This vehicle is shown only to illustrate how KROVA AUTOMOTIVE presents a listing — it is not for sale and is not KROVA inventory. Mileage, colours, location and price are illustrative.",
+  "highlights": [
+    "Plug-in hybrid with electric-only driving mode",
+    "Eight-speed dual-clutch transmission",
+    "Electric front axle with torque vectoring"
+  ],
+  "addedAt": "2026-10-28"
+}

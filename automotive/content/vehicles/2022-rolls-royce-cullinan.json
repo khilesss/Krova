@@ -1,0 +1,41 @@
+{
+  "make": "Rolls-Royce",
+  "model": "Cullinan",
+  "variant": "",
+  "year": 2022,
+  "status": "available",
+  "demo": true,
+  "featured": true,
+  "categories": [
+    "luxury",
+    "suv"
+  ],
+  "price": 1450000,
+  "currency": "AED",
+  "priceOnApplication": false,
+  "mileageKm": 9600,
+  "condition": "Pre-owned",
+  "bodyType": "SUV",
+  "exteriorColour": "Black",
+  "exteriorColourName": "Black Diamond",
+  "interiorColour": "Beige",
+  "interiorColourName": "Seashell leather",
+  "fuelType": "Petrol",
+  "transmission": "Automatic",
+  "drivetrain": "AWD",
+  "engine": "6.75 L twin-turbo V12",
+  "powerHp": 563,
+  "zeroToHundred": 5.2,
+  "topSpeedKmh": 250,
+  "city": "Dubai",
+  "country": "AE",
+  "images": [],
+  "summary": "Rolls-Royce's all-terrain motor car, built on the marque's Architecture of Luxury.",
+  "description": "Demonstration listing. This vehicle is shown only to illustrate how KROVA AUTOMOTIVE presents a listing — it is not for sale and is not KROVA inventory. Mileage, colours, location and price are illustrative.",
+  "highlights": [
+    "6.75 L twin-turbo V12",
+    "All-wheel drive and all-wheel steering",
+    "Self-levelling air suspension"
+  ],
+  "addedAt": "2026-10-15"
+}

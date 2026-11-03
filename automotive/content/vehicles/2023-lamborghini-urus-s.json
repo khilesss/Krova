@@ -1,0 +1,41 @@
+{
+  "make": "Lamborghini",
+  "model": "Urus",
+  "variant": "S",
+  "year": 2023,
+  "status": "available",
+  "demo": true,
+  "featured": false,
+  "categories": [
+    "suv",
+    "performance"
+  ],
+  "price": 1150000,
+  "currency": "AED",
+  "priceOnApplication": false,
+  "mileageKm": 6500,
+  "condition": "Pre-owned",
+  "bodyType": "SUV",
+  "exteriorColour": "Yellow",
+  "exteriorColourName": "Giallo Auge",
+  "interiorColour": "Black",
+  "interiorColourName": "Nero Ade",
+  "fuelType": "Petrol",
+  "transmission": "Automatic",
+  "drivetrain": "AWD",
+  "engine": "4.0 L twin-turbo V8",
+  "powerHp": 657,
+  "zeroToHundred": 3.5,
+  "topSpeedKmh": 305,
+  "city": "Dubai",
+  "country": "AE",
+  "images": [],
+  "summary": "Lamborghini's super SUV, with a twin-turbo V8 and air suspension.",
+  "description": "Demonstration listing. This vehicle is shown only to illustrate how KROVA AUTOMOTIVE presents a listing — it is not for sale and is not KROVA inventory. Mileage, colours, location and price are illustrative.",
+  "highlights": [
+    "4.0 L twin-turbo V8",
+    "Rear-wheel steering",
+    "Adaptive air suspension"
+  ],
+  "addedAt": "2026-09-10"
+}

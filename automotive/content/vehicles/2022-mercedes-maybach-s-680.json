@@ -1,0 +1,40 @@
+{
+  "make": "Mercedes-Maybach",
+  "model": "S 680",
+  "variant": "",
+  "year": 2022,
+  "status": "available",
+  "demo": true,
+  "featured": false,
+  "categories": [
+    "luxury"
+  ],
+  "price": 265000,
+  "currency": "USD",
+  "priceOnApplication": false,
+  "mileageKm": 14800,
+  "condition": "Pre-owned",
+  "bodyType": "Sedan",
+  "exteriorColour": "Silver",
+  "exteriorColourName": "High-tech Silver / Obsidian Black",
+  "interiorColour": "Beige",
+  "interiorColourName": "Macchiato Beige Nappa",
+  "fuelType": "Petrol",
+  "transmission": "Automatic",
+  "drivetrain": "AWD",
+  "engine": "6.0 L twin-turbo V12",
+  "powerHp": 604,
+  "zeroToHundred": 4.5,
+  "topSpeedKmh": 250,
+  "city": "Cape Town",
+  "country": "ZA",
+  "images": [],
+  "summary": "Maybach's long-wheelbase flagship saloon, with a twin-turbo V12.",
+  "description": "Demonstration listing. This vehicle is shown only to illustrate how KROVA AUTOMOTIVE presents a listing — it is not for sale and is not KROVA inventory. Mileage, colours, location and price are illustrative.",
+  "highlights": [
+    "6.0 L twin-turbo V12",
+    "Executive rear seating",
+    "Two-tone exterior finish"
+  ],
+  "addedAt": "2026-08-24"
+}
