@@ -32,15 +32,15 @@ export function Hero() {
         animate={reduce ? undefined : "show"}
       >
         <motion.p variants={fadeUp} className="eyebrow mb-6">
-          Maison de Chocolat · A Design Concept
+          Marque de Prestige · A Design Concept
         </motion.p>
 
         <motion.h1
           variants={fadeUp}
           className="font-serif text-[clamp(2.6rem,7vw,5.6rem)] font-semibold leading-[1.08] tracking-tight"
         >
-          The Taste of <span className="gold-text">Gold</span>,
-          <br className="hidden sm:block" /> Wrapped in{" "}
+          The Line of <span className="gold-text">Gold</span>,
+          <br className="hidden sm:block" /> Forged in{" "}
           <span className="gold-text">Midnight</span>.
         </motion.h1>
 
@@ -48,8 +48,8 @@ export function Hero() {
           variants={fadeUp}
           className="mx-auto mt-7 max-w-xl font-serif text-lg font-normal leading-relaxed text-ash sm:text-xl"
         >
-          A fictional luxury confectionery concept where craftsmanship, design,
-          and indulgence become one.
+          A fictional luxury automotive concept where engineering, design, and
+          desire become one.
         </motion.p>
 
         <motion.div
@@ -57,10 +57,10 @@ export function Hero() {
           className="mt-10 flex flex-wrap items-center justify-center gap-4"
         >
           <Button href="#collections" variant="gold">
-            Explore Collection
+            Explore the Range
           </Button>
           <Button href="#story" variant="ghost">
-            Discover the Story
+            Discover the Marque
           </Button>
         </motion.div>
       </motion.div>

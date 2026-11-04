@@ -2,14 +2,14 @@
 
 import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
-import type { Collection } from "@/lib/data";
+import type { Vehicle } from "@/lib/data";
 import { fadeUp } from "@/lib/motion";
 
 export function CollectionCard({
   item,
   priority = false,
 }: {
-  item: Collection;
+  item: Vehicle;
   priority?: boolean;
 }) {
   const reduce = useReducedMotion();
@@ -24,7 +24,7 @@ export function CollectionCard({
       <div className="relative aspect-[4/3] overflow-hidden">
         <Image
           src={item.image}
-          alt={`${item.name} — Krova Sweets concept artwork`}
+          alt={`${item.name} — Krova Automotives concept rendering`}
           fill
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           priority={priority}
@@ -49,7 +49,7 @@ export function CollectionCard({
             {item.price}
           </span>
           <span className="text-[0.72rem] uppercase tracking-wide2 text-cream/80 transition-colors group-hover:text-gold">
-            Discover
+            Configure
             <span className="ml-1 inline-block transition-transform duration-500 ease-luxe group-hover:translate-x-1">
               →
             </span>

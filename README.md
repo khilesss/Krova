@@ -1,15 +1,15 @@
-# Krova Sweets
+# Krova Automotives
 
-**Krova Sweets** — a **fictional** luxury confectionery brand concept.
-_"The Taste of Gold, Wrapped in Midnight."_
+**Krova Automotives** — a **fictional** luxury automotive brand concept.
+_"The Line of Gold, Forged in Midnight."_
 
 A premium, cinematic landing page built as a portfolio / UI-UX showcase: matte
 black, warm gold, elegant serif display type, soft ambient lighting, floating
 gold particles, and smooth premium animations.
 
-> **Disclaimer:** Krova Sweets is a fictional luxury brand concept created for
-> portfolio, UI/UX, and software development purposes only. It does not
-> represent a real company, and no products are actually sold.
+> **Disclaimer:** Krova Automotives is a fictional luxury automotive brand
+> concept created for portfolio, UI/UX, and software development purposes only.
+> It does not represent a real company, real vehicles, or real products.
 
 ## Tech stack
 
@@ -26,9 +26,10 @@ gold particles, and smooth premium animations.
 - SEO: rich metadata, Open Graph/Twitter, JSON-LD, `robots.txt`
 - Component-based architecture with reusable UI primitives
 - Hero with floating gold particles + ambient lighting
-- Five collection cards with luxury hover animations and SVG artwork
-- Brand story, four-pillar experience grid, animated stat counters,
-  fictional testimonials, and a footer disclaimer
+- Five vehicle cards (Noir GT, Aurum, Eclipse, Vantom, Sovereign) with luxury
+  hover animations and hand-drawn SVG car renderings
+- The Marque story, four-pillar ownership grid, animated spec counters,
+  fictional owner testimonials, and a footer disclaimer
 
 ## Project structure
 
@@ -42,11 +43,11 @@ components/
   BrandStory, Experience, Stats, Testimonials, Footer
   ui/               # Button, Reveal, SectionHeading, Wordmark
 lib/
-  data.ts           # all (fictional) content
+  data.ts           # all (fictional) content — vehicles, specs, copy
   motion.ts         # shared Framer Motion variants
   clsx.ts           # className helper
 public/
-  collections/*.svg # luxury product artwork placeholders
+  vehicles/*.svg    # luxury side-profile car renderings
   robots.txt
 ```
 
@@ -63,18 +64,10 @@ npm run dev      # http://localhost:3000
 npm run build    # outputs static site to ./out
 ```
 
-## Deploy (Netlify)
+## Deploy
 
-`netlify.toml` is preconfigured:
+**Netlify (drag & drop):** run `npm run build`, then drag the `out/` folder (or a
+zip of its contents) onto <https://app.netlify.com/drop>.
 
-- **Build command:** `npm run build`
-- **Publish directory:** `out`
-
-Pushing to the production branch triggers an automatic deploy.
-
-### A note on `npm audit`
-
-The remaining advisories concern the Next.js **server runtime** (image
-optimizer, RSC server responses, middleware, WebSocket upgrades). This site is
-a **static export** served as plain HTML/JS with no Next.js server, so those
-paths are not present in the deployed artifact.
+**Netlify (Git):** `netlify.toml` is preconfigured — build command `npm run build`,
+publish directory `out`. Pushing to the production branch triggers a deploy.

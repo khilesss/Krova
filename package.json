@@ -1,8 +1,8 @@
 {
-  "name": "krova-sweets",
+  "name": "krova-automotives",
   "version": "1.0.0",
   "private": true,
-  "description": "Krova Sweets — a fictional luxury confectionery brand concept (portfolio / UI-UX showcase).",
+  "description": "Krova Automotives — a fictional luxury automotive brand concept (portfolio / UI-UX showcase).",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

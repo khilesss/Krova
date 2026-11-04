@@ -12,9 +12,9 @@ export function Experience() {
     <section id="experience" className="scroll-mt-24 py-24 sm:py-32">
       <div className="container-luxe">
         <SectionHeading
-          eyebrow="The Experience"
-          title="Considered at Every Touch"
-          intro="Four pillars define the imagined Krova ritual — from the atelier to the unboxing."
+          eyebrow="Ownership"
+          title="Considered at Every Mile"
+          intro="Four pillars define the imagined Krova ritual — from the atelier to the open road."
         />
 
         <motion.ul

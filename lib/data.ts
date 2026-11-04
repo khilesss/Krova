@@ -1,9 +1,9 @@
 /**
- * Static content for the Krova Sweets concept site.
+ * Static content for the Krova Automotives concept site.
  * Everything here is fictional, demonstration-only copy.
  */
 
-export type Collection = {
+export type Vehicle = {
   slug: string;
   name: string;
   tagline: string;
@@ -13,56 +13,56 @@ export type Collection = {
   image: string;
 };
 
-export const collections: Collection[] = [
+export const vehicles: Vehicle[] = [
   {
-    slug: "gilded-truffles",
-    name: "Gilded Truffles",
-    tagline: "Bestseller",
+    slug: "noir-gt",
+    name: "Krova Noir GT",
+    tagline: "Flagship",
     description:
-      "Velvet single-origin ganache, hand-rolled and finished in shimmering 24K gold dust.",
-    price: "$56",
-    badge: "Bestseller",
-    image: "/collections/gilded-truffles.svg",
+      "A hand-built grand tourer. Naturally aspirated V12, gilded detailing, continents in a single breath.",
+    price: "from $420,000",
+    badge: "Flagship",
+    image: "/vehicles/noir-gt.svg",
   },
   {
-    slug: "amber-pralines",
-    name: "Amber Pralines",
-    tagline: "Limited",
-    description:
-      "Slow-caramelised hazelnut praline beneath a glassy, jewel-like amber shell.",
-    price: "$52",
-    badge: "Limited",
-    image: "/collections/amber-pralines.svg",
-  },
-  {
-    slug: "midnight-collection",
-    name: "Midnight Collection",
+    slug: "aurum",
+    name: "Krova Aurum",
     tagline: "Signature",
     description:
-      "An after-dark assortment of dark couture bonbons, composed for the quiet hours.",
-    price: "$74",
+      "The sovereign saloon. Whisper-quiet luxury wrapped around a 680 bhp heart.",
+    price: "from $380,000",
     badge: "Signature",
-    image: "/collections/midnight-collection.svg",
+    image: "/vehicles/aurum.svg",
   },
   {
-    slug: "noir-reserve",
-    name: "Noir Reserve",
-    tagline: "Rare",
+    slug: "eclipse",
+    name: "Krova Eclipse",
+    tagline: "Limited",
     description:
-      "Our deepest 80% reserve cacao, aged and gilded — pressed in numbered editions.",
-    price: "$88",
-    badge: "Rare",
-    image: "/collections/noir-reserve.svg",
+      "A track-bred hyper-coupé. Carbon monocoque, 1,000 bhp, built in a run of twenty-four.",
+    price: "from $1.2M",
+    badge: "Limited · 24 Units",
+    image: "/vehicles/eclipse.svg",
   },
   {
-    slug: "signature-box",
-    name: "Signature Box",
-    tagline: "Most Loved",
+    slug: "vantom",
+    name: "Krova Vantom",
+    tagline: "New",
     description:
-      "Twenty-four couture pieces sealed by hand in a lacquered black keepsake box.",
-    price: "$140",
-    badge: "Most Loved",
-    image: "/collections/signature-box.svg",
+      "An open-top roadster. The sky above, the gold line of the horizon ahead.",
+    price: "from $460,000",
+    badge: "New",
+    image: "/vehicles/vantom.svg",
+  },
+  {
+    slug: "sovereign",
+    name: "Krova Sovereign",
+    tagline: "Bespoke",
+    description:
+      "The coachbuilt state car. Commissioned one at a time, finished entirely to order.",
+    price: "by commission",
+    badge: "Bespoke",
+    image: "/vehicles/sovereign.svg",
   },
 ];
 
@@ -75,27 +75,27 @@ export type ExperienceItem = {
 export const experiences: ExperienceItem[] = [
   {
     index: "01",
-    title: "Artisan Process",
+    title: "Coachbuilt by Hand",
     description:
-      "Each piece is stone-ground, slow-conched over days, and tempered entirely by hand.",
+      "Every panel is shaped, fettled, and finished by a single artisan — never a production line.",
   },
   {
     index: "02",
-    title: "Elegant Packaging",
+    title: "Bespoke Commissioning",
     description:
-      "Matte midnight boxes, bound with a single gold thread and sealed with wax.",
+      "Paint mixed to your eye, hides chosen by hand, and 24K inlays set to your request.",
   },
   {
     index: "03",
-    title: "Premium Ingredients",
+    title: "Formula-Grade Engineering",
     description:
-      "Single-estate cacao, rare botanicals, and edible 24K gold — nothing ordinary.",
+      "Carbon monocoques and motorsport powertrains, developed without compromise.",
   },
   {
     index: "04",
-    title: "Limited Collections",
+    title: "Limited Allocation",
     description:
-      "Released in small numbered batches, so every collection remains quietly rare.",
+      "Each model is built in a small numbered run, so a Krova remains quietly rare.",
   },
 ];
 
@@ -108,34 +108,34 @@ export type Testimonial = {
 export const testimonials: Testimonial[] = [
   {
     quote:
-      "The truffles are obscene in the best way — genuinely the finest chocolate I've ever kept at home.",
+      "The Noir GT doesn't just move — it arrives. Nothing I've driven feels this deliberate.",
     name: "Amara L.",
     role: "Demonstration review",
   },
   {
     quote:
-      "Opening the Signature Box feels like an event. The presentation alone makes you look impossibly thoughtful.",
+      "Commissioning the Sovereign felt like designing a private jet. The attention to detail is absurd, in the best way.",
     name: "Daniel R.",
     role: "Demonstration review",
   },
   {
     quote:
-      "The Noir Reserve belongs in a museum — and then in your mouth. Restraint and indulgence in one bite.",
+      "The Eclipse is savage and serene at once. It belongs on a wall and on a circuit in equal measure.",
     name: "Sofia M.",
     role: "Demonstration review",
   },
 ];
 
 export const stats = [
-  { value: 100, suffix: "%", label: "Single-Origin Cacao" },
-  { value: 24, suffix: "K", label: "Edible Gold Finish" },
-  { value: 48, suffix: "h", label: "Slow-Conched Refining" },
-  { value: 12, suffix: "+", label: "Couture Confections" },
+  { value: 1000, suffix: "", label: "Peak Horsepower" },
+  { value: 350, suffix: "", label: "Top Speed · km/h" },
+  { value: 24, suffix: "", label: "Units Per Year" },
+  { value: 100, suffix: "%", label: "Hand Assembled" },
 ];
 
 export const navLinks = [
-  { href: "#collections", label: "Collections" },
-  { href: "#story", label: "Story" },
-  { href: "#experience", label: "Experience" },
-  { href: "#voices", label: "Voices" },
+  { href: "#collections", label: "The Range" },
+  { href: "#story", label: "The Marque" },
+  { href: "#experience", label: "Ownership" },
+  { href: "#voices", label: "Owners" },
 ];

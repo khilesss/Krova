@@ -12,8 +12,8 @@ export function Testimonials() {
     <section id="voices" className="scroll-mt-24 py-24 sm:py-32">
       <div className="container-luxe">
         <SectionHeading
-          eyebrow="Whispered Praise"
-          title="Voices in Low Lighting"
+          eyebrow="From the Owners"
+          title="Voices from the Driver's Seat"
           intro="Illustrative, demonstration-only testimonials written to showcase tone and layout."
         />
 

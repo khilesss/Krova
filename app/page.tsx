@@ -11,16 +11,16 @@ import { Footer } from "@/components/Footer";
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  name: "Krova Sweets",
+  name: "Krova Automotives",
   description:
-    "A fictional luxury confectionery brand concept created for portfolio and UI/UX showcase purposes.",
+    "A fictional luxury automotive brand concept created for portfolio and UI/UX showcase purposes.",
   inLanguage: "en",
   about: {
     "@type": "Brand",
-    name: "Krova Sweets",
-    slogan: "The Taste of Gold, Wrapped in Midnight.",
+    name: "Krova Automotives",
+    slogan: "The Line of Gold, Forged in Midnight.",
     disambiguatingDescription:
-      "Fictional brand. Not a real company; no products are sold.",
+      "Fictional brand. Not a real manufacturer; no vehicles are sold.",
   },
 };
 

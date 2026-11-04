@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Wordmark } from "./ui/Wordmark";
 import { navLinks } from "@/lib/data";
 
-const social = ["Instagram", "Pinterest", "Journal"];
+const social = ["Instagram", "YouTube", "Journal"];
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -13,7 +13,7 @@ export function Footer() {
         <div>
           <Wordmark />
           <p className="mt-5 max-w-xs text-sm leading-relaxed text-ash">
-            A fictional luxury confectionery concept — dressed in black and gold,
+            A fictional luxury automotive concept — dressed in black and gold,
             built as a design showcase.
           </p>
         </div>
@@ -55,8 +55,8 @@ export function Footer() {
               Concept
             </h3>
             <p className="text-sm leading-relaxed text-ash">
-              Portfolio &amp; UI/UX showcase. Not a real store — no products are
-              sold.
+              Portfolio &amp; UI/UX showcase. Not a real manufacturer — no
+              vehicles are sold.
             </p>
           </div>
         </div>
@@ -67,17 +67,17 @@ export function Footer() {
         <div className="rounded-lg border border-gold/15 bg-noir-panel p-6 text-center">
           <p className="text-xs leading-relaxed text-ash">
             <span className="font-medium text-gold">Disclaimer:</span> Krova
-            Sweets is a fictional luxury brand concept created for portfolio,
-            UI/UX, and software development purposes only. This website is a
-            design showcase and does not represent a real company or real
-            products.
+            Automotives is a fictional luxury automotive brand concept created
+            for portfolio, UI/UX, and software development purposes only. This
+            website is a design showcase and does not represent a real company,
+            real vehicles, or real products.
           </p>
         </div>
       </div>
 
       <div className="container-luxe mt-10 flex flex-col items-center justify-between gap-3 border-t border-gold/10 py-8 text-xs text-ash sm:flex-row">
-        <span>© {year} Krova Sweets — Concept. All rights reserved.</span>
-        <span>Designed in black &amp; gold · A fictional maison</span>
+        <span>© {year} Krova Automotives — Concept. All rights reserved.</span>
+        <span>Designed in black &amp; gold · A fictional marque</span>
       </div>
     </footer>
   );

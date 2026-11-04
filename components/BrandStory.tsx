@@ -22,39 +22,38 @@ export function BrandStory() {
 
         <div>
           <Reveal>
-            <p className="eyebrow mb-4">The Story</p>
+            <p className="eyebrow mb-4">The Marque</p>
             <h2 className="font-serif text-4xl font-semibold leading-tight sm:text-5xl">
-              A Concept Born of <span className="gold-text">Craft</span>
+              A Marque Born of <span className="gold-text">Obsession</span>
             </h2>
           </Reveal>
 
           <Reveal delay={0.1}>
             <p className="mt-6 text-base leading-relaxed text-ash">
-              Krova Sweets is an imagined maison — a design concept that asks
-              what confectionery might feel like if it were treated with the
-              reverence of haute couture. Every detail is{" "}
-              <span className="text-cream">handcrafted</span> in the telling:
-              from <span className="text-cream">rare ingredients</span> and
-              single-estate cacao to{" "}
-              <span className="text-cream">elegant presentation</span> and a
-              quiet, <span className="text-cream">timeless design</span>{" "}
-              language.
+              Krova Automotives is an imagined marque — a design concept that
+              asks what a motor car might become if it were built with the
+              reverence of haute couture. Every car is{" "}
+              <span className="text-cream">coachbuilt by hand</span>: from{" "}
+              <span className="text-cream">rare materials</span> and carbon
+              monocoques to{" "}
+              <span className="text-cream">elegant proportion</span> and a quiet,{" "}
+              <span className="text-cream">timeless design</span> language.
             </p>
           </Reveal>
 
           <Reveal delay={0.18}>
             <p className="mt-5 text-base leading-relaxed text-ash">
-              It does not exist as a company, and nothing here is for sale. It is
-              a portfolio exploration of how restraint, materiality, and ritual
-              can be composed into a brand the moment before the first bite.
+              It does not exist as a manufacturer, and nothing here is for sale.
+              It is a portfolio exploration of how engineering, materiality, and
+              desire can be composed into a brand — the moment before the key is
+              turned.
             </p>
           </Reveal>
 
           <Reveal delay={0.26}>
             <blockquote className="mt-8 border-l border-gold/40 pl-6 font-serif text-xl italic leading-relaxed text-cream sm:text-2xl">
-              “We named it Krova for the crown — because the last bite of
-              something truly fine should feel like being made royalty for a
-              moment.”
+              “We named it Krova for the crown — because the road ahead should
+              bow to no one.”
               <footer className="mt-3 text-xs uppercase not-italic tracking-wide2 text-gold">
                 — The Krova Atelier
               </footer>

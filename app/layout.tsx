@@ -17,36 +17,38 @@ const sans = Jost({
 });
 
 const SITE_DESCRIPTION =
-  "Krova Sweets — a fictional luxury confectionery concept where craftsmanship, design, and indulgence become one. A portfolio & UI/UX design showcase.";
+  "Krova Automotives — a fictional luxury automotive concept where engineering, design, and desire become one. A portfolio & UI/UX design showcase.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://krova-sweets.example"),
+  metadataBase: new URL("https://krova-automotives.example"),
   title: {
-    default: "Krova Sweets · The Taste of Gold, Wrapped in Midnight",
-    template: "%s · Krova Sweets",
+    default: "Krova Automotives · The Line of Gold, Forged in Midnight",
+    template: "%s · Krova Automotives",
   },
   description: SITE_DESCRIPTION,
-  applicationName: "Krova Sweets",
+  applicationName: "Krova Automotives",
   keywords: [
-    "luxury chocolate",
-    "confectionery",
-    "premium dessert brand",
+    "luxury car",
+    "supercar",
+    "grand tourer",
+    "coachbuilt",
+    "automotive design concept",
     "UI/UX design concept",
     "portfolio",
-    "Krova Sweets",
+    "Krova Automotives",
   ],
   authors: [{ name: "Krova Atelier" }],
   category: "design",
   openGraph: {
     type: "website",
-    title: "Krova Sweets · The Taste of Gold, Wrapped in Midnight",
+    title: "Krova Automotives · The Line of Gold, Forged in Midnight",
     description: SITE_DESCRIPTION,
-    siteName: "Krova Sweets",
+    siteName: "Krova Automotives",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Krova Sweets · The Taste of Gold, Wrapped in Midnight",
+    title: "Krova Automotives · The Line of Gold, Forged in Midnight",
     description: SITE_DESCRIPTION,
   },
   robots: {

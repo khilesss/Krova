@@ -1,4 +1,4 @@
-const items = ["Single Origin", "24K Gilded", "Hand Tempered", "Small Batch"];
+const items = ["Hand Coachbuilt", "24K Gilded", "V12 Power", "Limited Allocation"];
 
 export function Marquee() {
   // Duplicate the list so the -50% translate loop is seamless.
