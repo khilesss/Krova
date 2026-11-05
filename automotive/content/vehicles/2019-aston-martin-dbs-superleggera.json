@@ -1,0 +1,41 @@
+{
+  "make": "Aston Martin",
+  "model": "DBS Superleggera",
+  "variant": "",
+  "year": 2019,
+  "status": "available",
+  "demo": true,
+  "featured": false,
+  "categories": [
+    "performance",
+    "luxury"
+  ],
+  "price": 165000,
+  "currency": "GBP",
+  "priceOnApplication": false,
+  "mileageKm": 18700,
+  "condition": "Pre-owned",
+  "bodyType": "Coupé",
+  "exteriorColour": "Grey",
+  "exteriorColourName": "Magnetic Silver",
+  "interiorColour": "Red",
+  "interiorColourName": "Oxblood leather",
+  "fuelType": "Petrol",
+  "transmission": "Automatic",
+  "drivetrain": "RWD",
+  "engine": "5.2 L twin-turbo V12",
+  "powerHp": 715,
+  "zeroToHundred": 3.4,
+  "topSpeedKmh": 340,
+  "city": "London",
+  "country": "GB",
+  "images": [],
+  "summary": "A twin-turbo V12 grand tourer with a carbon-fibre body.",
+  "description": "Demonstration listing. This vehicle is shown only to illustrate how KROVA AUTOMOTIVE presents a listing — it is not for sale and is not KROVA inventory. Mileage, colours, location and price are illustrative.",
+  "highlights": [
+    "5.2 L twin-turbo V12",
+    "Carbon-fibre body panels",
+    "Eight-speed automatic transmission"
+  ],
+  "addedAt": "2026-10-11"
+}

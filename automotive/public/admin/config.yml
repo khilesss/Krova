@@ -1,0 +1,163 @@
+# Decap CMS — KROVA AUTOMOTIVE listing management (served at /admin/).
+#
+# Paths are relative to the REPOSITORY ROOT (this app lives in /automotive).
+# Every save commits to git; Netlify rebuilds and the site updates.
+#
+# Setup (once): Netlify → Identity → Enable; Registration → Invite only;
+# Services → Git Gateway → Enable; then invite staff from the Identity tab.
+
+backend:
+  name: git-gateway
+  # [REPLACE] the branch Netlify deploys to production.
+  branch: main
+  commit_messages:
+    create: "Listing: add {{slug}}"
+    update: "Listing: update {{slug}}"
+    delete: "Listing: remove {{slug}}"
+    uploadMedia: "Media: upload {{path}}"
+    deleteMedia: "Media: delete {{path}}"
+
+# Draft → In review → Ready workflow before anything goes live.
+publish_mode: editorial_workflow
+
+media_folder: "automotive/public/uploads/vehicles"
+public_folder: "/uploads/vehicles"
+
+site_url: /
+display_url: /
+logo_url: ""
+
+collections:
+  - name: vehicles
+    label: Vehicles
+    label_singular: Vehicle
+    description: >-
+      Add, edit, reserve, mark sold or remove listings. Upload multiple images per vehicle;
+      the first image is the cover. Untick "Demonstration listing" only for real vehicles.
+    folder: "automotive/content/vehicles"
+    format: json
+    extension: json
+    create: true
+    delete: true
+    slug: "{{year}}-{{make}}-{{model}}"
+    identifier_field: model
+    summary: "{{year}} {{make}} {{model}} {{variant}} — {{status}}"
+    sortable_fields: [addedAt, year, make, price, mileageKm]
+    view_filters:
+      - { label: Available, field: status, pattern: available }
+      - { label: Reserved, field: status, pattern: reserved }
+      - { label: Sold, field: status, pattern: sold }
+      - { label: Demonstration, field: demo, pattern: true }
+    view_groups:
+      - { label: Manufacturer, field: make }
+      - { label: Status, field: status }
+    fields:
+      - { label: "Status", name: status, widget: select, default: available,
+          options: [{ label: Available, value: available }, { label: Reserved, value: reserved }, { label: Sold, value: sold }] }
+      - { label: "Demonstration listing", name: demo, widget: boolean, default: false,
+          hint: "Demonstration listings are labelled on the site and hidden from search engines." }
+      - { label: "Featured on home page", name: featured, widget: boolean, default: false }
+      - { label: "Date added", name: addedAt, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+
+      - { label: "Manufacturer", name: make, widget: string, hint: "e.g. Ferrari, Lamborghini, Rolls-Royce" }
+      - { label: "Model", name: model, widget: string }
+      - { label: "Variant / edition", name: variant, widget: string, required: false }
+      - { label: "Model year", name: year, widget: number, value_type: int, min: 1900, max: 2100 }
+      - label: "Categories"
+        name: categories
+        widget: select
+        multiple: true
+        min: 1
+        options:
+          - { label: Hypercars, value: hypercars }
+          - { label: Supercars, value: supercars }
+          - { label: Luxury Vehicles, value: luxury }
+          - { label: Performance Vehicles, value: performance }
+          - { label: SUVs, value: suv }
+          - { label: Classic & Collector, value: classic }
+          - { label: Limited Editions, value: limited }
+
+      - { label: "Price on application", name: priceOnApplication, widget: boolean, default: false }
+      - { label: "Asking price", name: price, widget: number, value_type: int, required: false, hint: "Leave empty for price on application." }
+      - { label: "Currency", name: currency, widget: select, default: USD, options: [USD, EUR, GBP, ZAR, AED, CHF] }
+
+      - { label: "Mileage (km)", name: mileageKm, widget: number, value_type: int, min: 0 }
+      - { label: "Condition", name: condition, widget: select, default: Pre-owned, options: [New, Pre-owned, Collector] }
+      - { label: "Body type", name: bodyType, widget: select,
+          options: [Coupé, Convertible, Roadster, Targa, SUV, Sedan, Estate, Hatchback, Pickup] }
+      - { label: "Exterior colour (family)", name: exteriorColour, widget: select,
+          options: [Black, White, Grey, Silver, Red, Blue, Green, Yellow, Orange, Brown, Beige, Purple, Gold, Other] }
+      - { label: "Exterior colour name", name: exteriorColourName, widget: string, required: false, hint: "Manufacturer name, e.g. Rosso Corsa" }
+      - { label: "Interior colour (family)", name: interiorColour, widget: select,
+          options: [Black, White, Grey, Red, Blue, Green, Brown, Beige, Orange, Yellow, Other] }
+      - { label: "Interior description", name: interiorColourName, widget: string, required: false }
+      - { label: "Fuel type", name: fuelType, widget: select, options: [Petrol, Hybrid, Electric, Diesel] }
+      - { label: "Transmission", name: transmission, widget: select, options: [Automatic, Dual-clutch, Manual, Single-speed, Direct drive] }
+      - { label: "Drivetrain", name: drivetrain, widget: select, options: [RWD, AWD, FWD] }
+      - { label: "Engine", name: engine, widget: string, hint: "e.g. 4.0 L twin-turbo V8" }
+      - { label: "Power (hp)", name: powerHp, widget: number, value_type: int }
+      - { label: "0–100 km/h (seconds)", name: zeroToHundred, widget: number, value_type: float, required: false }
+      - { label: "Top speed (km/h)", name: topSpeedKmh, widget: number, value_type: int, required: false }
+
+      - { label: "City", name: city, widget: string }
+      - { label: "Country code", name: country, widget: select,
+          hint: "ISO country code",
+          options: [AE, CH, DE, GB, IT, MC, US, ZA] }
+
+      - label: "Images"
+        name: images
+        widget: list
+        required: false
+        summary: "{{fields.alt}}"
+        hint: "First image is the cover. Upload only photography you own or are licensed to use."
+        fields:
+          - { label: Image, name: src, widget: image }
+          - { label: "Alt text", name: alt, widget: string, hint: "Describe the shot, e.g. 'Front three-quarter view'" }
+
+      - { label: "Summary", name: summary, widget: text, hint: "One or two sentences shown at the top of the listing." }
+      - { label: "Description", name: description, widget: text, required: false }
+      - { label: "Highlights", name: highlights, widget: list, required: false, field: { label: Highlight, name: highlight, widget: string } }
+
+      - label: "Source (partner listings only)"
+        name: source
+        widget: object
+        required: false
+        collapsed: true
+        hint: "For vehicles held by another dealer: credit them and link back to the original listing."
+        fields:
+          - { label: "Source name", name: name, widget: string, required: false }
+          - { label: "Original listing URL", name: url, widget: string, required: false }
+          - { label: "Dealer", name: dealer, widget: string, required: false }
+
+  - name: settings
+    label: Settings
+    editor: { preview: false }
+    files:
+      - name: site
+        label: Site
+        file: "automotive/content/settings/site.json"
+        fields:
+          - { label: "Site URL", name: siteUrl, widget: string, hint: "Production domain, e.g. https://krova-automotive.com" }
+          - { label: "Base currency (filters)", name: baseCurrency, widget: select, options: [USD, EUR, GBP, ZAR, AED, CHF] }
+          - label: "Exchange rates to base currency"
+            name: fxToBase
+            widget: object
+            hint: "1 unit of each currency in the base currency. Used only for sorting and price filters."
+            fields:
+              - { label: USD, name: USD, widget: number, value_type: float }
+              - { label: EUR, name: EUR, widget: number, value_type: float }
+              - { label: GBP, name: GBP, widget: number, value_type: float }
+              - { label: ZAR, name: ZAR, widget: number, value_type: float }
+              - { label: AED, name: AED, widget: number, value_type: float }
+              - { label: CHF, name: CHF, widget: number, value_type: float }
+          - { label: "Exchange-rate note", name: fxNote, widget: text }
+          - label: "Contact details"
+            name: contact
+            widget: object
+            hint: "Leave blank until real details exist — blank fields are hidden on the site."
+            fields:
+              - { label: Email, name: email, widget: string, required: false }
+              - { label: Phone, name: phone, widget: string, required: false }
+              - { label: WhatsApp, name: whatsapp, widget: string, required: false }
+              - { label: Address, name: address, widget: string, required: false }
+              - { label: Instagram, name: instagram, widget: string, required: false }

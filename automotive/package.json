@@ -1,0 +1,26 @@
+{
+  "name": "krova-automotive",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KROVA AUTOMOTIVE — exotic vehicle brokerage, sourcing, customisation and collector concierge.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out",
+    "import:listings": "node scripts/import-listings.mjs"
+  },
+  "dependencies": {
+    "next": "14.2.35",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.16.15",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.15",
+    "typescript": "^5.6.3"
+  }
+}

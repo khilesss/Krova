@@ -1,0 +1,41 @@
+{
+  "make": "McLaren",
+  "model": "Senna",
+  "variant": "",
+  "year": 2019,
+  "status": "reserved",
+  "demo": true,
+  "featured": false,
+  "categories": [
+    "hypercars",
+    "limited"
+  ],
+  "price": 1250000,
+  "currency": "USD",
+  "priceOnApplication": false,
+  "mileageKm": 1200,
+  "condition": "Collector",
+  "bodyType": "Coupé",
+  "exteriorColour": "Grey",
+  "exteriorColourName": "Grey / Carbon",
+  "interiorColour": "Black",
+  "interiorColourName": "Carbon Black Alcantara",
+  "fuelType": "Petrol",
+  "transmission": "Dual-clutch",
+  "drivetrain": "RWD",
+  "engine": "4.0 L twin-turbo V8",
+  "powerHp": 789,
+  "zeroToHundred": 2.8,
+  "topSpeedKmh": 335,
+  "city": "Dubai",
+  "country": "AE",
+  "images": [],
+  "summary": "McLaren's track-focused Ultimate Series car, limited to 500 road cars.",
+  "description": "Demonstration listing. This vehicle is shown only to illustrate how KROVA AUTOMOTIVE presents a listing — it is not for sale and is not KROVA inventory. Mileage, colours, location and price are illustrative.",
+  "highlights": [
+    "Production limited to 500 units",
+    "Active aerodynamics with large rear wing",
+    "RaceActive Chassis Control II"
+  ],
+  "addedAt": "2026-09-22"
+}

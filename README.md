@@ -1,53 +1,58 @@
-# Krova Automotives
+# Krova Forge
 
-**Krova Automotives** — a **fictional** luxury automotive brand concept.
-_"The Line of Gold, Forged in Midnight."_
+**Krova Forge** — a luxury web design, AI automation, branding, and digital
+growth agency.
 
-A premium, cinematic landing page built as a portfolio / UI-UX showcase: matte
-black, warm gold, elegant serif display type, soft ambient lighting, floating
-gold particles, and smooth premium animations.
+A premium single-page website: matte black, luxury gold, strong serif display
+type, generous spacing, and restrained, weighty animation.
 
-> **Disclaimer:** Krova Automotives is a fictional luxury automotive brand
-> concept created for portfolio, UI/UX, and software development purposes only.
-> It does not represent a real company, real vehicles, or real products.
+## Authenticity policy
+
+This site contains **no fabricated credibility**:
+
+- No invented clients, client logos, awards, statistics, or media mentions.
+- No fake testimonials — the testimonial and case-study sections are honest,
+  clearly labelled placeholders until real proof exists.
+- Portfolio items are self-initiated **concept studies**, labelled as such.
+- Anything marked `[PLACEHOLDER — …]` in the code must only ever be replaced
+  with real information.
 
 ## Tech stack
 
 - **Next.js 14** (App Router) — statically exported (`output: "export"`)
 - **React 18** + **TypeScript** (strict)
 - **Tailwind CSS** — custom black & gold design tokens
-- **Framer Motion** — entrance, scroll-reveal, hover & counter animations
-- **next/font** (Playfair Display + Jost) and **next/image** (lazy-loaded)
+- **Framer Motion** — entrance, scroll-reveal, and micro-interactions
+- **next/font** (Playfair Display + Inter)
 
 ## Highlights
 
 - Mobile-first, fully responsive, accessible (skip link, focus rings, ARIA,
   `prefers-reduced-motion` support throughout)
-- SEO: rich metadata, Open Graph/Twitter, JSON-LD, `robots.txt`
-- Component-based architecture with reusable UI primitives
-- Hero with floating gold particles + ambient lighting
-- Five vehicle cards (Noir GT, Aurum, Eclipse, Vantom, Sovereign) with luxury
-  hover animations and hand-drawn SVG car renderings
-- The Marque story, four-pillar ownership grid, animated spec counters,
-  fictional owner testimonials, and a footer disclaimer
+- SEO: rich metadata, Open Graph/Twitter, JSON-LD `ProfessionalService`
+  schema, `robots.txt`
+- Hand-built CSS/SVG interface mockups (browser, phone, dashboard, n8n-style
+  workflow) — no stock or AI-generated imagery
+- Working contact form via **Netlify Forms** (static-export friendly;
+  enable form detection in the Netlify dashboard after the first deploy)
 
 ## Project structure
 
 ```
 app/
-  layout.tsx        # fonts, metadata/SEO, <html> shell, skip link
-  page.tsx          # composes all sections + JSON-LD
+  layout.tsx        # fonts, metadata/SEO, JSON-LD schema, skip link
+  page.tsx          # composes all sections
   globals.css       # Tailwind layers, base theme, reduced-motion
 components/
-  Navbar, Hero, GoldParticles, Marquee, Collections, CollectionCard,
-  BrandStory, Experience, Stats, Testimonials, Footer
-  ui/               # Button, Reveal, SectionHeading, Wordmark
+  Navbar, Hero, Industries, Services, Capabilities, Portfolio,
+  Process, WhyKrova, Proof (case studies + testimonials placeholders),
+  Faq, Contact, Footer
+  ui/               # Button, Reveal, SectionHeading, Wordmark, Mockups
 lib/
-  data.ts           # all (fictional) content — vehicles, specs, copy
+  data.ts           # all site content (single source of truth for copy)
   motion.ts         # shared Framer Motion variants
   clsx.ts           # className helper
 public/
-  vehicles/*.svg    # luxury side-profile car renderings
   robots.txt
 ```
 
@@ -64,10 +69,25 @@ npm run dev      # http://localhost:3000
 npm run build    # outputs static site to ./out
 ```
 
-## Deploy
+## Deploy (Netlify)
 
-**Netlify (drag & drop):** run `npm run build`, then drag the `out/` folder (or a
-zip of its contents) onto <https://app.netlify.com/drop>.
+`netlify.toml` is preconfigured:
 
-**Netlify (Git):** `netlify.toml` is preconfigured — build command `npm run build`,
-publish directory `out`. Pushing to the production branch triggers a deploy.
+- **Build command:** `npm run build`
+- **Publish directory:** `out`
+
+After the first deploy, enable **Forms → form detection** in the Netlify
+dashboard so the `project-enquiry` contact form starts receiving submissions.
+
+## Before launch checklist
+
+- Replace `SITE_URL` in `app/layout.tsx` with the real production domain.
+- Add real contact details in `components/Footer.tsx` (marked placeholder).
+- Replace concept studies with real client work as it ships.
+- Replace testimonial/case-study placeholders only with real client content.
+
+## KROVA AUTOMOTIVE
+
+The [`automotive/`](automotive/) folder holds the separate KROVA AUTOMOTIVE website and vehicle marketplace, a
+standalone Next.js app with its own `package.json` and `netlify.toml`. Deploy it as its own Netlify site with the
+base directory set to `automotive`. See [`automotive/README.md`](automotive/README.md).

@@ -1,0 +1,41 @@
+{
+  "make": "Porsche",
+  "model": "918 Spyder",
+  "variant": "",
+  "year": 2015,
+  "status": "sold",
+  "demo": true,
+  "featured": false,
+  "categories": [
+    "hypercars",
+    "limited"
+  ],
+  "price": 1650000,
+  "currency": "USD",
+  "priceOnApplication": false,
+  "mileageKm": 4800,
+  "condition": "Collector",
+  "bodyType": "Roadster",
+  "exteriorColour": "Silver",
+  "exteriorColourName": "Liquid Metal Silver",
+  "interiorColour": "Black",
+  "interiorColourName": "Black leather",
+  "fuelType": "Hybrid",
+  "transmission": "Dual-clutch",
+  "drivetrain": "AWD",
+  "engine": "4.6 L V8 + two electric motors",
+  "powerHp": 875,
+  "zeroToHundred": 2.6,
+  "topSpeedKmh": 345,
+  "city": "Miami",
+  "country": "US",
+  "images": [],
+  "summary": "Porsche's plug-in hybrid hypercar, one of 918 built.",
+  "description": "Demonstration listing. This vehicle is shown only to illustrate how KROVA AUTOMOTIVE presents a listing — it is not for sale and is not KROVA inventory. Mileage, colours, location and price are illustrative.",
+  "highlights": [
+    "Production limited to 918 units",
+    "Plug-in hybrid with front and rear electric motors",
+    "Seven-speed PDK"
+  ],
+  "addedAt": "2026-09-27"
+}

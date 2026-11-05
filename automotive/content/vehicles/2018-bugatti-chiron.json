@@ -1,0 +1,41 @@
+{
+  "make": "Bugatti",
+  "model": "Chiron",
+  "variant": "",
+  "year": 2018,
+  "status": "available",
+  "demo": true,
+  "featured": true,
+  "categories": [
+    "hypercars",
+    "limited"
+  ],
+  "price": null,
+  "currency": "EUR",
+  "priceOnApplication": true,
+  "mileageKm": 2100,
+  "condition": "Pre-owned",
+  "bodyType": "Coupé",
+  "exteriorColour": "Blue",
+  "exteriorColourName": "Atlantic Blue / Carbon",
+  "interiorColour": "Blue",
+  "interiorColourName": "Blue leather",
+  "fuelType": "Petrol",
+  "transmission": "Dual-clutch",
+  "drivetrain": "AWD",
+  "engine": "8.0 L quad-turbo W16",
+  "powerHp": 1479,
+  "zeroToHundred": 2.4,
+  "topSpeedKmh": 420,
+  "city": "Zurich",
+  "country": "CH",
+  "images": [],
+  "summary": "An 8.0 L quad-turbo W16 hypercar from a production run of 500.",
+  "description": "Demonstration listing. This vehicle is shown only to illustrate how KROVA AUTOMOTIVE presents a listing — it is not for sale and is not KROVA inventory. Mileage, colours, location and price are illustrative.",
+  "highlights": [
+    "8.0 L quad-turbo W16",
+    "Production limited to 500 units",
+    "Seven-speed dual-clutch transmission"
+  ],
+  "addedAt": "2026-10-05"
+}

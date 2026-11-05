@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    background: #050505;
+  }
+  body {
+    @apply bg-ink font-sans text-paper antialiased;
+    font-weight: 300;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: #c2a36b;
+    color: #050505;
+  }
+  :focus-visible {
+    outline: 1px solid #c2a36b;
+    outline-offset: 3px;
+  }
+  input,
+  select,
+  textarea {
+    font-weight: 300;
+  }
+}
+
+@layer components {
+  .container-house {
+    @apply mx-auto w-full max-w-[1360px] px-5 sm:px-8 lg:px-12;
+  }
+
+  .hairline {
+    @apply border-line;
+  }
+
+  /* Studio placeholder: a dark architectural space with a key light. */
+  .studio {
+    background:
+      radial-gradient(ellipse 60% 55% at 50% 18%, rgba(255, 255, 255, 0.075), transparent 70%),
+      radial-gradient(ellipse 40% 30% at 50% 74%, rgba(194, 163, 107, 0.06), transparent 70%),
+      linear-gradient(180deg, #16171a 0%, #0c0c0e 62%, #070708 100%);
+  }
+  .studio-floor {
+    position: absolute;
+    left: 8%;
+    right: 8%;
+    top: 68%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.16), transparent);
+  }
+  .studio-floor::after {
+    content: "";
+    position: absolute;
+    inset: 1px 10% auto;
+    height: 60px;
+    background: radial-gradient(ellipse 50% 100% at 50% 0%, rgba(255, 255, 255, 0.05), transparent);
+  }
+  .studio-sweep {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 35%;
+    transform: translateX(-120%);
+    background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.035), transparent);
+  }
+
+  .field {
+    @apply w-full border-0 border-b border-paper/15 bg-transparent px-0 py-3 text-base text-paper placeholder:text-fog transition-colors duration-300 focus:border-gold focus:outline-none focus:ring-0;
+  }
+  .field-label {
+    @apply block text-[0.62rem] font-medium uppercase tracking-house text-mist;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-2 border border-line px-4 py-2 text-[0.68rem] uppercase tracking-wide2 text-mist transition-colors duration-300 hover:border-paper/30 hover:text-paper;
+  }
+  .chip-active {
+    @apply border-gold/60 text-gold;
+  }
+
+  .grain {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+    opacity: 0.05;
+    mix-blend-mode: overlay;
+  }
+}
+
+/* Native select arrow, restyled */
+select.field {
+  appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, #a3a3a8 50%),
+    linear-gradient(135deg, #a3a3a8 50%, transparent 50%);
+  background-position: calc(100% - 10px) 55%, calc(100% - 5px) 55%;
+  background-size: 5px 5px;
+  background-repeat: no-repeat;
+  padding-right: 1.5rem;
+}
+select.field option {
+  background: #0f1011;
+  color: #f4f3ef;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

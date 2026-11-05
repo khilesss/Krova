@@ -1,0 +1,41 @@
+{
+  "make": "Porsche",
+  "model": "911 Carrera RS 2.7",
+  "variant": "Touring",
+  "year": 1973,
+  "status": "available",
+  "demo": true,
+  "featured": true,
+  "categories": [
+    "classic",
+    "limited"
+  ],
+  "price": 850000,
+  "currency": "EUR",
+  "priceOnApplication": false,
+  "mileageKm": 88000,
+  "condition": "Collector",
+  "bodyType": "Coupé",
+  "exteriorColour": "White",
+  "exteriorColourName": "Grand Prix White",
+  "interiorColour": "Black",
+  "interiorColourName": "Black leatherette",
+  "fuelType": "Petrol",
+  "transmission": "Manual",
+  "drivetrain": "RWD",
+  "engine": "2.7 L flat-six",
+  "powerHp": 207,
+  "zeroToHundred": 5.8,
+  "topSpeedKmh": 245,
+  "city": "Munich",
+  "country": "DE",
+  "images": [],
+  "summary": "The homologation special that founded the RS name.",
+  "description": "Demonstration listing. This vehicle is shown only to illustrate how KROVA AUTOMOTIVE presents a listing — it is not for sale and is not KROVA inventory. Mileage, colours, location and price are illustrative.",
+  "highlights": [
+    "2.7 L flat-six",
+    "Lightweight homologation special",
+    "Iconic ducktail rear spoiler"
+  ],
+  "addedAt": "2026-09-14"
+}

@@ -1,0 +1,40 @@
+{
+  "make": "Ferrari",
+  "model": "Testarossa",
+  "variant": "",
+  "year": 1989,
+  "status": "available",
+  "demo": true,
+  "featured": false,
+  "categories": [
+    "classic"
+  ],
+  "price": 165000,
+  "currency": "EUR",
+  "priceOnApplication": false,
+  "mileageKm": 41000,
+  "condition": "Collector",
+  "bodyType": "Coupé",
+  "exteriorColour": "Red",
+  "exteriorColourName": "Rosso Corsa",
+  "interiorColour": "Beige",
+  "interiorColourName": "Crema leather",
+  "fuelType": "Petrol",
+  "transmission": "Manual",
+  "drivetrain": "RWD",
+  "engine": "4.9 L flat-12",
+  "powerHp": 385,
+  "zeroToHundred": 5.8,
+  "topSpeedKmh": 290,
+  "city": "Monaco",
+  "country": "MC",
+  "images": [],
+  "summary": "The defining Ferrari of the 1980s, with its mid-mounted flat-12 and side strakes.",
+  "description": "Demonstration listing. This vehicle is shown only to illustrate how KROVA AUTOMOTIVE presents a listing — it is not for sale and is not KROVA inventory. Mileage, colours, location and price are illustrative.",
+  "highlights": [
+    "Mid-mounted 4.9 L flat-12",
+    "Five-speed manual gearbox",
+    "Pininfarina design with signature side strakes"
+  ],
+  "addedAt": "2026-09-18"
+}
