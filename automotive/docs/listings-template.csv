@@ -1,0 +1,2 @@
+Make,Model,Variant,Year,Price,Currency,Mileage km,Condition,Body Type,Exterior Colour,Exterior Colour Name,Interior Colour,Interior Colour Name,Fuel,Transmission,Drivetrain,Engine,HP,0-100,Top Speed,City,Country,Categories,Status,Images,Summary,Highlights,Source URL,Dealer
+EXAMPLE-Make,EXAMPLE-Model,,2024,250000,USD,1500,Pre-owned,Coupé,Red,,Black,,Petrol,Dual-clutch,RWD,4.0 L V8,600,3.0,320,Johannesburg,ZA,supercars|performance,available,/uploads/vehicles/photo-1.jpg|/uploads/vehicles/photo-2.jpg,One-sentence summary of the car.,First highlight|Second highlight,,
